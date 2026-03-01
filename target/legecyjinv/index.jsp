@@ -1,0 +1,1 @@
+<%@ page response.sendRedirect("products"); %>

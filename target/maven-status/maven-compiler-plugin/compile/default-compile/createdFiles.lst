@@ -1,0 +1,7 @@
+com\jstock\servlet\InvoiceServlet.class
+com\jstock\model\Invoice.class
+com\jstock\model\Product.class
+com\jstock\servlet\AppListener.class
+com\jstock\db\DBUtil.class
+com\jstock\servlet\ProductServlet.class
+com\jstock\model\InvoiceItem.class
